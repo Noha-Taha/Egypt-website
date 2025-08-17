@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(133, 174, 7);
+}
+nav ul{
+    background-color: rgb(45, 100, 231);
+    border-radius: 25px;
+    border: solid black 3px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+nav ul li{
+    display: inline;
+    margin-left: 10px;
